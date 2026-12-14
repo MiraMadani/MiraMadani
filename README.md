@@ -230,3 +230,18 @@ Neural network for handwritten digit recognition using PyTorch.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10172A,50:252B55,100:493B76&height=110&section=footer" width="100%"/>
 
 </div>
+
+
+
+
+<div align="center">
+
+  <img src="./seb.gif"
+       width="220"
+       alt="Sebastian Solace Pixel Art"/>
+
+  <br>
+
+  <i>Stay mysterious. Stay extraordinary.</i>
+
+</div>
