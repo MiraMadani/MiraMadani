@@ -163,13 +163,7 @@ Neural network for handwritten digit recognition using PyTorch.
 <a href="https://github.com/MiraMadani/mnist-digit-classifier-pytorch">↗ View Repository</a>
 
 </td>
-<td width="50%" valign="top">
 
-
-
-<a href="https://github.com/MiraMadani/PythonHomeworks">↗ View Repository</a>
-
-</td>
 </tr>
 </table>
 
