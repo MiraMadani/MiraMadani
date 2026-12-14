@@ -6,11 +6,6 @@
 
 <h2>Machine Learning Engineer | Applied Mathematics Student</h2>
 
-<p>
-  <img src="https://img.shields.io/badge/Focus-Machine%20Learning-8B7CF6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ICPC-Regional%20Gold%20Medalist-DAA520?style=for-the-badge"/>
-</p>
 
 <p>
   <a href="https://github.com/MiraMadani">
