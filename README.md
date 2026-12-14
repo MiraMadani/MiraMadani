@@ -1,201 +1,207 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=200&color=gradient&text=Amira%20Madani&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=55&desc=Applied%20Mathematics%20%7C%20AI%20%7C%20Machine%20Learning&descAlignY=75&descSize=17](https://capsule-render.vercel.app/api?type=venom\&height=200\&color=gradient\&text=Amira%20Madani\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=55\&desc=Applied%20Mathematics%20%7C%20AI%20%7C%20Machine%20Learning\&descAlignY=75\&descSize=17)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B33,50:302B63,100:24243E&height=190&section=header&text=AMIRA%20MADANI&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=APPLIED%20MATHEMATICS%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=13&descAlignY=65&descColor=C4B5FD" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=Applied+Mathematics+Student;Aspiring+AI%2FML+Engineer;Exploring+Deep+Learning+%26+Neural+Networks;Turning+Mathematics+into+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=9B8CFF\&center=true\&vCenter=true\&width=650\&lines=Applied+Mathematics+Student;Aspiring+AI%2FML+Engineer;Exploring+Deep+Learning+%26+Neural+Networks;Turning+Mathematics+into+Intelligent+Solutions)" />
+<br>
 
-\<br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Applied+Mathematics+Student;Aspiring+Machine+Learning+Engineer;Exploring+AI+%26+Deep+Learning;Mathematics+meets+Artificial+Intelligence" />
 
-\<a href="[https://github.com/MiraMadani](https://github.com/MiraMadani)">
-\<img src="[https://img.shields.io/badge/GitHub-MiraMadani-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-MiraMadani-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<img src="[https://img.shields.io/badge/Focus-Artificial%20Intelligence-8B7CF6?style=for-the-badge](https://img.shields.io/badge/Focus-Artificial%20Intelligence-8B7CF6?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/ICPC-Regional%20Gold%20Medalist-FFD700?style=for-the-badge&logo=hackthebox&logoColor=black](https://img.shields.io/badge/ICPC-Regional%20Gold%20Medalist-FFD700?style=for-the-badge\&logo=hackthebox\&logoColor=black)"/>
+<br><br>
 
-\</div>
+<a href="https://github.com/MiraMadani">
+<img src="https://img.shields.io/badge/GitHub-MiraMadani-24243E?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<img src="https://img.shields.io/badge/ICPC-Regional%20Gold%20Medalist-C9A7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Field-AI%20%26%20ML-24243E?style=flat-square"/>
 
----
+</div>
 
-## 👩‍💻 About Me
+<br>
 
-Hello! I'm Amira, a third-year **Applied Mathematics student** at Odesa I. I. Mechnikov National University.
+## 01 — About Me
 
-I'm passionate about combining mathematical theory, programming, and artificial intelligence to solve complex real-world problems.
+<img align="right" width="130" src="https://skillicons.dev/icons?i=python,pytorch,cpp" />
 
-- 🎓 Studying Applied Mathematics.
-- 🏆 ICPC Regional Contest Gold Medalist.
-- 📐 Strong interest in Linear Algebra, Probability Theory, Statistics and Mathematical Modeling.
-- 🤖 Exploring Machine Learning, Deep Learning and AI Engineering.
-- 💡 Enjoy solving challenging problems and building practical projects.
+I'm **Amira**, a third-year Applied Mathematics student at Odesa I. I. Mechnikov National University, Ukraine.
 
-\<br>
+I enjoy exploring the intersection of mathematics, computer science and artificial intelligence — turning theoretical concepts into practical computational solutions.
 
-## 🛠️ Tech Stack
+- 🎓 Applied Mathematics undergraduate
+- 🏆 ICPC Regional Contest Gold Medalist
+- 📐 Interested in mathematical modeling and numerical methods
+- 🤖 Focused on Machine Learning and Deep Learning
+- 🔍 Curious about how intelligent systems work under the hood
 
-### Programming Languages
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,cpp,cs](https://skillicons.dev/icons?i=python,cpp,cs)" />
-\</p>
-
-### Data Science & Machine Learning
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=pytorch](https://skillicons.dev/icons?i=pytorch)" />
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge\&logo=scipy\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
-\</p>
-
-### Tools & Technologies
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,django,docker,postgresql,linux,vscode](https://skillicons.dev/icons?i=git,github,django,docker,postgresql,linux,vscode)" />
-\</p>
+<br clear="right"/>
 
 ---
 
-## 🔬 Areas of Interest
+## 02 — Technical Arsenal
 
-\<table>
-\<tr>
-\<td align="center" width="33%">
+<div align="center">
 
-### 🤖
+**PROGRAMMING LANGUAGES**
 
-**Machine Learning**
+<img src="https://skillicons.dev/icons?i=python,cpp,cs&theme=dark" />
 
-\<sub>Predictive Modeling & Statistical Learning\</sub>
+<br><br>
 
-\</td>
-\<td align="center" width="33%">
+**DATA SCIENCE & MACHINE LEARNING**
 
-### 🧠
+<img src="https://img.shields.io/badge/NumPy-4B6B9B?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-483D8B?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-526B9C?style=for-the-badge&logo=scipy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-D98B45?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-BB584B?style=for-the-badge&logo=pytorch&logoColor=white"/>
 
-**Deep Learning**
+<br><br>
 
-\<sub>Neural Networks & PyTorch\</sub>
+**DEVELOPMENT TOOLS**
 
-\</td>
-\<td align="center" width="33%">
+<img src="https://skillicons.dev/icons?i=git,github,django,docker,postgresql,linux&theme=dark"/>
 
-### 📐
-
-**Mathematical Modeling**
-
-\<sub>Numerical Methods & Optimization\</sub>
-
-\</td>
-\</tr>
-\<tr>
-\<td align="center">
-
-### 👁️
-
-**Computer Vision**
-
-\<sub>Image Processing & Recognition\</sub>
-
-\</td>
-\<td align="center">
-
-### 💬
-
-**NLP & LLMs**
-
-\<sub>Natural Language Processing\</sub>
-
-\</td>
-\<td align="center">
-
-### ⚡
-
-**AI Engineering**
-
-\<sub>Building Intelligent Systems\</sub>
-
-\</td>
-\</tr>
-\</table>
+</div>
 
 ---
 
-## 📚 Currently Learning
+## 03 — Research & Interests
 
-\<p> \<img src="[https://img.shields.io/badge/Advanced_Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Advanced_Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square](https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Deep_Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/Deep_Learning-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Data_Science-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Data_Science-150458?style=flat-square\&logo=pandas\&logoColor=white)"/> \</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Advanced Python and Software Engineering.
-- Machine Learning algorithms and model evaluation.
-- Deep Learning with PyTorch.
-- Data Analysis and Feature Engineering.
+### ∑ Mathematical Foundations
 
----
+- Linear Algebra
+- Probability Theory
+- Mathematical Statistics
+- Differential Equations
+- Numerical Methods
+- Mathematical Modeling
 
-## 🚀 Featured Projects
+</td>
+<td width="50%" valign="top">
 
-\<table> \<tr> \<td width="50%">
+### ◈ Artificial Intelligence
 
-\<h3 align="center">🧠 MNIST Digit Classifier\</h3>
+- Machine Learning
+- Deep Learning
+- Neural Networks
+- Computer Vision
+- Natural Language Processing
+- AI Engineering
 
-\<p align="center"> Handwritten digit classification using a neural network built with PyTorch. \</p>
-
-\<p align="center"> \<a href="[https://github.com/MiraMadani/mnist-digit-classifier-pytorch](https://github.com/MiraMadani/mnist-digit-classifier-pytorch)"> \<img src="[https://img.shields.io/badge/View_Project-8B7CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-8B7CF6?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \</p>
-
-\</td> \<td width="50%">
-
-\<h3 align="center">🐍 Python Homeworks\</h3>
-
-\<p align="center"> Python programming exercises, object-oriented programming and practical assignments. \</p>
-
-\<p align="center"> \<a href="[https://github.com/MiraMadani/PythonHomeworks](https://github.com/MiraMadani/PythonHomeworks)"> \<img src="[https://img.shields.io/badge/View_Project-8B7CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-8B7CF6?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \</p>
-
-\</td> \</tr> \</table>
-
----
-
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=MiraMadani&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MiraMadani\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MiraMadani&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MiraMadani\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\<br>\<br>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=MiraMadani&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=MiraMadani\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🏅 Achievements
+## 04 — Selected Projects
 
-\<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<img src="[https://img.shields.io/badge/ICPC-Regional%20Contest%20Gold%20Medalist-FFD700?style=for-the-badge&logo=medal&logoColor=black](https://img.shields.io/badge/ICPC-Regional%20Contest%20Gold%20Medalist-FFD700?style=for-the-badge\&logo=medal\&logoColor=black)"/>
+<h3>◈ MNIST Digit Classifier</h3>
 
-\<br>\<br>
+A neural network for handwritten digit recognition, implemented using PyTorch.
 
-\<img src="[https://img.shields.io/badge/Infomatrix_Ukraine-3rd%20Place-9B8CFF?style=for-the-badge](https://img.shields.io/badge/Infomatrix_Ukraine-3rd%20Place-9B8CFF?style=for-the-badge)"/>
+<br>
 
-\</div>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+
+<br><br>
+
+<a href="https://github.com/MiraMadani/mnist-digit-classifier-pytorch">↗ Explore repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>◈ Python Homeworks</h3>
+
+Programming exercises covering Python fundamentals, OOP and software development concepts.
+
+<br>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/OOP-8B7CF6?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/MiraMadani/PythonHomeworks">↗ Explore repository</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📫 Connect With Me
+## 05 — Currently Exploring
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/MiraMadani](https://github.com/MiraMadani)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+| Area | Focus |
+|:---|:---|
+| Python | Advanced Python & Software Architecture |
+| Machine Learning | Algorithms, Evaluation & Optimization |
+| Deep Learning | Neural Networks & PyTorch |
+| Data Science | Data Analysis & Feature Engineering |
+| AI Engineering | Intelligent Applications & LLMs |
 
-\<br>\<br>
+</div>
 
-*“The beauty of mathematics meets the power of artificial intelligence.”*
+---
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)"/>
+## 06 — GitHub Analytics
 
-\</div>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MiraMadani&show_icons=true&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MiraMadani&layout=compact&theme=transparent&hide_border=true&title_color=A78BFA&text_color=C9D1D9"/>
+
+<br><br>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=MiraMadani&theme=transparent&hide_border=true&ring=A78BFA&fire=F59E0B&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E"/>
+
+</div>
+
+---
+
+## 07 — Achievements
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/ICPC-Regional%20Contest%20Gold%20Medalist-C9A7FF?style=for-the-badge"/>
+
+&nbsp;
+
+<img src="https://img.shields.io/badge/INFOMATRIX%20UKRAINE-3rd%20PLACE-9B8CFF?style=for-the-badge"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's build something meaningful.
+
+Interested in mathematics, intelligent systems and challenging problems.
+
+<br>
+
+<a href="https://github.com/MiraMadani">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-8B7CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+*“Understanding the mathematics. Engineering the intelligence.”*
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:161B33&height=110&section=footer" width="100%"/>
+
+</div>
