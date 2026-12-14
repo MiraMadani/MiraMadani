@@ -22,17 +22,17 @@
 
 ---
 
-## 👩‍💻 About Me
+##  About Me
 
 I'm Amira, a third-year Applied Mathematics student at **Odesa I. I. Mechnikov National University**, Ukraine.
 
 I'm interested in developing intelligent systems by combining mathematical foundations, statistical methods and modern machine learning techniques.
 
-- 🎓 Applied Mathematics undergraduate.
-- 🏆 ICPC Regional Contest Gold Medalist.
-- 📐 Strong mathematical foundation in Linear Algebra, Calculus, Probability Theory and Mathematical Statistics.
-- 🤖 Focused on Machine Learning, Deep Learning and AI Engineering.
-- 🔬 Interested in Mathematical Modeling, Numerical Methods and Neural Networks.
+-  Applied Mathematics undergraduate.
+-  ICPC Regional Contest Gold Medalist.
+-  Strong mathematical foundation in Linear Algebra, Calculus, Probability Theory and Mathematical Statistics.
+-  Focused on Machine Learning, Deep Learning and AI Engineering.
+-  Interested in Mathematical Modeling, Numerical Methods and Neural Networks.
 
 ---
 
@@ -84,7 +84,7 @@ I'm interested in developing intelligent systems by combining mathematical found
 
 ---
 
-## 🧠 Areas of Expertise & Interest
+##  Areas of Expertise & Interest
 
 <table>
 <tr>
@@ -143,13 +143,13 @@ I'm interested in developing intelligent systems by combining mathematical found
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🧠 MNIST Digit Classifier</h3>
+<h3> MNIST Digit Classifier</h3>
 
 Neural network for handwritten digit recognition using PyTorch.
 
@@ -165,16 +165,7 @@ Neural network for handwritten digit recognition using PyTorch.
 </td>
 <td width="50%" valign="top">
 
-<h3>🐍 Python Homeworks</h3>
 
-Python programming exercises, OOP, software development concepts and practical assignments.
-
-<br>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/OOP-8B7CF6?style=flat-square"/>
-
-<br><br>
 
 <a href="https://github.com/MiraMadani/PythonHomeworks">↗ View Repository</a>
 
