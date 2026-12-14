@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Amira Madani 👋
+# Hi, I'm Amira Madani 
 
 ### Applied Mathematics Student | Aspiring AI/ML Engineer
 
@@ -8,11 +8,11 @@
 
 <br>
 
-🎓 Third-year Applied Mathematics student at **Odesa I. I. Mechnikov National University**
+ Third-year Applied Mathematics student at **Odesa I. I. Mechnikov National University**
 
 🏆 **ICPC Regional Contest Gold Medalist**
 
-🔬 Interested in Machine Learning, Deep Learning, Mathematical Modeling & Artificial Intelligence.
+ Interested in Machine Learning, Deep Learning, Mathematical Modeling & Artificial Intelligence.
 
 <br>
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 🧠 About Me
+##  About Me
 
 - 📐 Strong mathematical background in Linear Algebra, Calculus, Probability Theory and Mathematical Statistics.
 - 🤖 Passionate about building intelligent systems and exploring machine learning algorithms.
@@ -49,21 +49,21 @@
   <img src="https://skillicons.dev/icons?i=git,github,django,docker,postgresql,linux" />
 </p>
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Advanced Python & Software Engineering
 - Machine Learning & Statistical Learning
 - Deep Learning with PyTorch
 - Data Analysis & Feature Engineering
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
 | [MNIST Digit Classifier](https://github.com/MiraMadani/mnist-digit-classifier-pytorch) | Handwritten digit classification | PyTorch |
 | [Python Homeworks](https://github.com/MiraMadani/PythonHomeworks) | Python programming and OOP practice | Python |
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
