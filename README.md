@@ -226,14 +226,6 @@ Neural network for handwritten digit recognition using PyTorch.
 <i>Mathematics behind intelligence. Code behind innovation.</i>
 
 <br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10172A,50:252B55,100:493B76&height=110&section=footer" width="100%"/>
-
-</div>
-
-
-
-
 <div align="center">
 
   <img src="./seb.gif"
@@ -245,3 +237,12 @@ Neural network for handwritten digit recognition using PyTorch.
   <i>Stay mysterious. Stay extraordinary.</i>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10172A,50:252B55,100:493B76&height=110&section=footer" width="100%"/>
+
+</div>
+
+
+
+
+
